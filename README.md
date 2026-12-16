@@ -16,7 +16,8 @@
 | 作业8 | `hw08-parallel-trend` | 平行趋势检验与事件研究 |
 | 作业10 | `hw10-mall4j-deploy` | Mall4j 电商网站本地部署 |
 | 作业12 | `hw12-heterogeneity` | 分组回归与异质性检验 |
-| 作业13 | `hw13-github-translator` | GitHub 中文助手浏览器扩展（Manifest V3 实时英译中） |
+| 作业13 | `hw13-annual-report-viz` | 年度报表可视化 |
+| 作业14 | `hw14-github-translator` | GitHub 中文助手浏览器扩展（Manifest V3 实时英译中） |
 
 ## 访问方式
 
